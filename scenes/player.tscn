@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://dqnaqj8yb6hwd"]
+
+[ext_resource type="Script" uid="uid://dhojb01i6t155" path="res://scripts/player.gd" id="1_ofpvf"]
+[ext_resource type="Texture2D" uid="uid://cee4e1cow7vpp" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_000.png" id="2_a8ls1"]
+[ext_resource type="Texture2D" uid="uid://hsslbumrum3s" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_001.png" id="3_qfm1y"]
+[ext_resource type="Texture2D" uid="uid://cqnuufw4mxtx0" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_002.png" id="4_fulsm"]
+[ext_resource type="Texture2D" uid="uid://cpd6mcbctc8s1" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_003.png" id="5_4r5pv"]
+[ext_resource type="Texture2D" uid="uid://cpkmpskp1jv0l" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_004.png" id="6_60mlk"]
+[ext_resource type="Texture2D" uid="uid://dd1h1qbu3nlq6" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_005.png" id="7_i4ail"]
+[ext_resource type="Texture2D" uid="uid://tb145cf5jv8e" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_IDLE_006.png" id="8_a38lo"]
+[ext_resource type="Texture2D" uid="uid://d0x6mupw2w57n" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_000.png" id="9_4ni07"]
+[ext_resource type="Texture2D" uid="uid://bie7s7f1f7ng0" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_001.png" id="10_l71n6"]
+[ext_resource type="Texture2D" uid="uid://bd51tf4mr6fgf" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_002.png" id="11_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://2l2v0x46ls3b" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_003.png" id="12_ujl30"]
+[ext_resource type="Texture2D" uid="uid://d0a2dslwn6iqc" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_004.png" id="13_31cv2"]
+[ext_resource type="Texture2D" uid="uid://cvmmmdr8rsm5c" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_005.png" id="14_pf23h"]
+[ext_resource type="Texture2D" uid="uid://bnf48i8sva5qx" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_JUMP_006.png" id="15_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://bdr8s6rtdp0lo" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_000.png" id="16_a38lo"]
+[ext_resource type="Texture2D" uid="uid://dpr2sdxe7s2pm" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_001.png" id="17_4ni07"]
+[ext_resource type="Texture2D" uid="uid://4iyrossptdxr" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_002.png" id="18_l71n6"]
+[ext_resource type="Texture2D" uid="uid://ctf7jn8oyb6sl" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_003.png" id="19_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://dpq6mqcw3jwga" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_004.png" id="20_ujl30"]
+[ext_resource type="Texture2D" uid="uid://dxykkeigqfm8x" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_005.png" id="21_31cv2"]
+[ext_resource type="Texture2D" uid="uid://v4moo0mk6hdd" path="res://assets/sprites/free-2d-pirate-character-sprites/PNG/1/1_entity_000_RUN_006.png" id="22_pf23h"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_81gkq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_a8ls1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qfm1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fulsm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4r5pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_60mlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_i4ail")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a38lo")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_dt7fs")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_pf23h")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bvcm0"]
+radius = 5.0
+
+[node name="Player" type="CharacterBody2D" unique_id=2053574408]
+z_index = 5
+collision_layer = 2
+script = ExtResource("1_ofpvf")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=71214844]
+position = Vector2(5.484375, -5.914062)
+scale = Vector2(0.018729838, 0.019975347)
+sprite_frames = SubResource("SpriteFrames_81gkq")
+animation = &"run"
+autoplay = "idle"
+frame_progress = 0.55388874
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=604408120]
+position = Vector2(3, -3)
+shape = SubResource("CircleShape2D_bvcm0")

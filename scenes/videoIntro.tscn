@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bfp3rxctklvwl"]
+
+[ext_resource type="Script" uid="uid://d4b3816ujno5w" path="res://scripts/video_intro.gd" id="1_14dvg"]
+[ext_resource type="VideoStream" uid="uid://x7qlwfsffeg0" path="res://assets/video/game intro.ogv" id="1_o0n27"]
+
+[node name="videoIntro" type="Control" unique_id=1297024346]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_14dvg")
+
+[node name="VideoPlayer" type="VideoStreamPlayer" parent="." unique_id=2068924456]
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.875002
+anchor_bottom = 14.925001
+offset_left = -1.0
+offset_top = -5.0
+offset_right = -0.00012207031
+offset_bottom = -6.1035156e-05
+stream = ExtResource("1_o0n27")
+expand = true
